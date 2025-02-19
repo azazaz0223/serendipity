@@ -6,6 +6,9 @@
 
     <body
         class="page-template-default page page-id-14 woocommerce-block-theme-has-button-styles mfn-footer-default  color-custom content-brightness-light input-brightness-light style-simple underline-links button-animation-fade layout-full-width if-modern-overlay hide-love header-transparent header-fw sticky-header sticky-tb-color ab-hide menu-link-color menuo-right menuo-no-borders subheader-both-center responsive-overflow-x-mobile mobile-tb-center mobile-side-slide no-sec-padding-mob mobile-mini-mr-ll mobile-sticky mobile-header-mini mobile-icon-user-ss mobile-icon-wishlist-ss mobile-icon-search-ss mobile-icon-wpml-ss mobile-icon-action-ss tr-header tr-menu be-page-14 be-reg-2756">
+
+        @include('frontend.layout.gtmBody')
+
         <div id="Wrapper">
 
             @include('frontend.layout.header')

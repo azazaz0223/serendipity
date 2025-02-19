@@ -8,6 +8,9 @@
     <body
         class="page-template-default page page-id-52 mfn-footer-default color-custom content-brightness-light input-brightness-light style-default button-round layout-full-width if-modern-overlay no-content-padding header-transparent header-fw sticky-header sticky-tb-color ab-hide menu-link-color menuo-right logo-sticky-width-auto subheader-both-center footer-copy-center mobile-tb-center mobile-side-slide mobile-mini-mr-ll mobile-icon-user-ss mobile-icon-wishlist-ss mobile-icon-search-ss mobile-icon-wpml-ss mobile-icon-action-ss tr-header tr-menu be-page-52 be-reg-26408"
         style="background-color: #FFE0E0;">
+
+        @include('frontend.layout.gtmBody')
+
         <div id="Wrapper">
 
             <!-- Header Start -->

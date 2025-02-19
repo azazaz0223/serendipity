@@ -2,14 +2,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="format-detection" content="telephone=no">
 <meta name="csrf-token" content="{{ csrf_token() }}">
-<meta name="keywords" content="覓秘, 覓秘, 覓秘">
-<meta name="description" content="覓秘 最懂「你」的輕矯正 Serendipity">
+<meta name="keywords" content="隱形矯正, 輕矯正, 透明牙套, 牙齒矯正, 美齒, 微笑設計, 矯正推薦, 牙套, 牙齒美學, 自信笑容">
+<meta name="description" content="想要改善牙齒排列但不想戴鋼牙？Serendipity覓秘隱形矯正，舒適透明，輕鬆塑造理想笑容，讓你更自信。">
 <meta property="og:locale" content="zh_TW">
-<meta property="og:title" content="SERENDIPITY - serendipity">
+<meta property="og:title" content="Serendipity覓秘｜隱形矯正新選擇，輕鬆擁有自信笑容">
 <meta property="og:site_name" content="serendipity">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{{ url('') }}">
-<meta property="og:description" content="覓秘 最懂「你」的輕矯正 Serendipity">
+<meta property="og:description" content="想要改善牙齒排列但不想戴鋼牙？Serendipity覓秘隱形矯正，舒適透明，輕鬆塑造理想笑容，讓你更自信。">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: dark)">
 <title>{{ env('FRONTEND_NAME') }}</title>
@@ -29,6 +29,24 @@
 <link rel="dns-prefetch" href="https://fonts.googleapis.com/">
 <link rel="dns-prefetch" href="https://www.googletagmanager.com/">
 
+<!-- Google Tag Manager -->
+<script>
+    (function(w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({
+            'gtm.start': new Date().getTime(),
+            event: 'gtm.js'
+        });
+        var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s),
+            dl = l != 'dataLayer' ? '&l=' + l : '';
+        j.async = true;
+        j.src =
+            'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+        f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-MP53WC7X');
+</script>
+<!-- End Google Tag Manager -->
 
 <script type="text/javascript">
     ! function(i, n) {
