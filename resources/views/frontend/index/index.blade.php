@@ -968,7 +968,7 @@
                                                                                 aria-hidden="true"></i>{{ $question->title }}
                                                                         </div>
                                                                         <div class="answer">
-                                                                            {{ $question->answer }}
+                                                                            {!! nl2br(e($question->answer)) !!}
                                                                         </div>
                                                                     </div>
                                                                 @endforeach
