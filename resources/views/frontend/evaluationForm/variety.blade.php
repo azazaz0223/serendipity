@@ -259,7 +259,7 @@
                                                     <div
                                                         class="mcb-column-inner mcb-column-inner-a2d53ad45 mcb-item-button-inner">
                                                         <a class="button button_full_width button_size_4 button_dark"
-                                                            onclick="nextStep()">
+                                                            onclick="nextStep(this)">
                                                             <span class="button_label">下一步</span>
                                                         </a>
                                                     </div>
@@ -299,7 +299,9 @@
                 }
             })
 
-            function nextStep() {
+            function nextStep(element) {
+                element.off('click');
+
                 let data = JSON.parse(localStorage.getItem("evaluationForm"));
 
                 $(".tooth.active").each(function() {
