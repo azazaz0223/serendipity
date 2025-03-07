@@ -300,7 +300,8 @@
             })
 
             function nextStep(element) {
-                element.prop('disabled', true);
+                var $element = $(element);
+                $element.prop('disabled', true);
 
                 let data = JSON.parse(localStorage.getItem("evaluationForm"));
 
