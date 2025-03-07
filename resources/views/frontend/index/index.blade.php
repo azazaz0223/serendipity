@@ -52,8 +52,7 @@
                                     <div class="section_video">
                                         <div class="mask"></div>
                                         @forelse ($videos as $video)
-                                            <video poster="" autoplay="true" loop="true" muted="muted"
-                                                playsinline="true">
+                                            <video poster="" autoplay="true" loop="true" muted="muted" preload="auto" playsinline="true">
                                                 <source type="video/mp4" src="{{ $video }}" />
                                             </video>
                                         @empty
