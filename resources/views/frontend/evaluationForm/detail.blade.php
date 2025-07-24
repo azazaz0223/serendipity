@@ -348,7 +348,7 @@
                                 timer: 3000
                             }).then((result) => {
                                 assessmentHandler.init();
-                                location.href = "{{ route('frontend.index') }}";
+                                location.href = "https://line.me/R/ti/p/@801wsyow?oat_content=url&ts=07301357";
                             });
                         };
                     },
