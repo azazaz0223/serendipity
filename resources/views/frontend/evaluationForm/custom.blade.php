@@ -7,8 +7,8 @@
     <script type="text/javascript" src="{{ asset('js/jquery-3.5.1.js') }}"></script>
     <script type="text/javascript" src="{{ asset('js/jquery.form.min.js') }}"></script>
     <style id='custom-inline-css' type='text/css'>
-        .chaty-channels {
-            display: none;
+        .chaty-svg path {
+            fill: #38B900
         }
 
         .footer_button {
