@@ -300,8 +300,13 @@
             })
 
             function nextStep(element) {
-                var $element = $(element);
-                $element.prop('disabled', true);
+                let $element = $('a.button.button_full_width.button_size_4.button_dark');
+                $element.off('click').removeAttr('onclick');
+                $element.addClass('disabled').css({
+                    'pointer-events': 'none',
+                    'opacity': '0.5',
+                    'cursor': 'not-allowed'
+                });
 
                 let data = JSON.parse(localStorage.getItem("evaluationForm"));
 
