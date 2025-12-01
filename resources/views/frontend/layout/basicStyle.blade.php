@@ -12,6 +12,8 @@
 <meta property="og:description" content="想要改善牙齒排列但不想戴鋼牙？Serendipity覓秘隱形矯正，舒適透明，輕鬆塑造理想笑容，讓你更自信。">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: dark)">
+<meta name="google-site-verification" content="H5lBwrR3jHYPzjmxv7JNFNg7C8S6VltlP_XY34h8b3k" />
+
 <title>{{ env('FRONTEND_NAME') }}</title>
 
 {{-- Google Web Fonts --}}
