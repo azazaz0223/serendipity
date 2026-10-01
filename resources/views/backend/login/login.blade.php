@@ -27,6 +27,7 @@
                     <input type="text" name="account" class="form-control loginFill" placeholder="請輸入帳號">
                     <span>密碼</span>
                     <input type="password" name="password" class="form-control loginFill mgb8" placeholder="請輸入密碼">
+                    @csrf
                 </div>
 
                 @if (session('error'))
