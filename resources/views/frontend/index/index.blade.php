@@ -521,7 +521,7 @@
                                                         class="mcb-column-inner mfn-module-wrapper mcb-column-inner-1220ecdb3 mcb-item-spacer-inner">
                                                     </div>
                                                 </div>
-                                                @for ($i = 1; $i <= 4; $i++)
+                                                @for ($i = 1; $i <= 3; $i++)
                                                     <div
                                                         class="column mcb-column mcb-item-5584d12dd one-fourth laptop-one-fourth tablet-one-fourth mobile-one column_pricing_item pricing_item-style-table">
                                                         <div
@@ -715,7 +715,7 @@
                                                                 class="mcb-column-inner mfn-module-wrapper mcb-column-inner-f96aa8398 mcb-item-spacer-inner">
                                                             </div>
                                                         </div>
-                                                        @for ($i = 1; $i <= 4; $i++)
+                                                        @for ($i = 1; $i <= 3; $i++)
                                                             <div
                                                                 class="column mcb-column mcb-item-b2b71ec0a one-fourth laptop-one-fourth tablet-one-fourth mobile-one-fourth column_column mfn-icon-box mfn-icon-box-box-scale">
                                                                 <div
