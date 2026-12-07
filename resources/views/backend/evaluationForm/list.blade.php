@@ -192,7 +192,7 @@
                 </table>
 
                 @empty(!$evaluationForms)
-                    {{ $evaluationForms->withQueryString()->links('backend.pagination.pagination') }}
+                    {{ $evaluationForms->links('backend.pagination.pagination') }}
                 @endempty
             </div>
         </div>
