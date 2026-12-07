@@ -139,7 +139,7 @@
                                     @case(0)
                                         <td>
                                             <span class="badge rounded-pill bg-secondary text-dark bg-opacity-25 fs-6 fw-normal">
-                                                申請中
+                                                新填單
                                             </span>
                                         </td>
                                     @break
@@ -147,7 +147,7 @@
                                     @case(1)
                                         <td>
                                             <span class="badge rounded-pill bg-warning text-dark bg-opacity-25 fs-6 fw-normal">
-                                                未回覆
+                                                追蹤中 (未接)
                                             </span>
                                         </td>
                                     @break
@@ -155,7 +155,7 @@
                                     @case(2)
                                         <td>
                                             <span class="badge rounded-pill bg-primary text-dark bg-opacity-25 fs-6 fw-normal">
-                                                已連繫
+                                                追蹤中 (考慮中)
                                             </span>
                                         </td>
                                     @break
@@ -163,7 +163,13 @@
                                     @case(3)
                                         <td>
                                             <span class="badge rounded-pill bg-success text-dark bg-opacity-25 fs-6 fw-normal">
-                                                已預約
+                                                已預約諮詢
+                                            </span>
+                                        </td>
+                                    @case(3)
+                                        <td>
+                                            <span class="badge rounded-pill bg-danger text-dark bg-opacity-25 fs-6 fw-normal">
+                                                不需要
                                             </span>
                                         </td>
                                     @break

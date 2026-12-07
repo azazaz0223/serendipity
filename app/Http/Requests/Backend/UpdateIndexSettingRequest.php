@@ -27,7 +27,7 @@ class UpdateIndexSettingRequest extends BaseRequest
 
         $rules['subtitle_suitable_aligners'] = 'nullable|string|max:50';
 
-        for ($i = 1; $i <= 3; $i++) {
+        for ($i = 1; $i <= 4; $i++) {
             $rules["plan_{$i}_name"] = 'nullable|string|max:40';
             $rules["plan_{$i}_price"] = 'nullable|string|min:0';
             $rules["plan_{$i}_severity"] = 'nullable|string|max:40';
@@ -39,7 +39,7 @@ class UpdateIndexSettingRequest extends BaseRequest
         $rules['subtitle_payment_methods'] = 'nullable|string|max:50';
         $rules['payment_full_amount'] = 'nullable|string|max:36';
 
-        for ($i = 1; $i <= 3; $i++) {
+        for ($i = 1; $i <= 4; $i++) {
             $rules["payment_{$i}_name"] = 'nullable|string|max:12';
             $rules["payment_{$i}_price"] = 'nullable|string|max:16';
             $rules["payment_{$i}_description"] = 'nullable|string|max:12';

@@ -47,6 +47,12 @@ class IndexSetting extends Model
         'plan_3_region',
         'plan_3_treatment',
         'plan_3_description',
+        'plan_4_name',
+        'plan_4_price',
+        'plan_4_severity',
+        'plan_4_region',
+        'plan_4_treatment',
+        'plan_4_description',
         'subtitle_payment_methods',
         'payment_full_amount',
         'payment_1_name',
@@ -58,5 +64,8 @@ class IndexSetting extends Model
         'payment_3_name',
         'payment_3_price',
         'payment_3_description',
+        'payment_4_name',
+        'payment_4_price',
+        'payment_4_description',
     ];
 }

@@ -4,6 +4,16 @@
             margin: 0;
         }
 
+        /* 統一 Plan 每一個欄位的最小高度 */
+        #price .pricing-box .plan-inside ul li {
+            min-height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
         #Top_bar .top_bar_right .action_button:hover {
             background: #b50609;
         }
@@ -141,10 +151,10 @@
         }
 
         /*.iconbox .mcb-item-icon_box_2-inner{
-                align-content:center!important;
-                display:flex;
-                align-items:center;
-            }*/
+                                align-content:center!important;
+                                display:flex;
+                                align-items:center;
+                            }*/
 
         @media only screen and (max-width: 767px) {
             .track img {

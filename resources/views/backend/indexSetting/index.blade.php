@@ -197,11 +197,12 @@
                             <li class="active"><a href="#tab_2-1">方案1</a></li>
                             <li class=""><a href="#tab_2-2">方案2</a></li>
                             <li class=""><a href="#tab_2-3">方案3</a></li>
+                            <li class=""><a href="#tab_2-4">方案4</a></li>
                         </ul>
                         <div class="clear"></div>
 
                         <div class="tab_container">
-                            @for ($i = 1; $i <= 3; $i++)
+                            @for ($i = 1; $i <= 4; $i++)
                                 <div id="tab_2-{{ $i }}" class="tab_content">
 
                                     <div class="col-lg-12 col-12">
@@ -308,11 +309,12 @@
                             <li class="active"><a href="#tab_3-1">方案1</a></li>
                             <li class=""><a href="#tab_3-2">方案2</a></li>
                             <li class=""><a href="#tab_3-3">方案3</a></li>
+                            <li class=""><a href="#tab_3-4">方案4</a></li>
                         </ul>
                         <div class="clear"></div>
 
                         <div class="tab_container">
-                            @for ($i = 1; $i <= 3; $i++)
+                            @for ($i = 1; $i <= 4; $i++)
                                 <div id="tab_3-{{ $i }}" class="tab_content">
 
                                     <div class="col-lg-12 col-12">
@@ -385,8 +387,8 @@
                 this.blur();
             });
 
-            $("#tab_2-2, #tab_2-3").hide();
-            $("#tab_3-2, #tab_3-3").hide();
+            $("#tab_2-2, #tab_2-3, #tab_2-4").hide();
+            $("#tab_3-2, #tab_3-3, #tab_3-4").hide();
         });
 
         const csrfToken = $('meta[name="csrf-token"]').attr('content');
@@ -414,7 +416,7 @@
 
                 case 'plan':
                     data.append("subtitle_suitable_aligners", $("#subtitle_suitable_aligners").val());
-                    for (let i = 1; i <= 3; i++) {
+                    for (let i = 1; i <= 4; i++) {
                         data.append(`plan_${i}_name`, $(`#plan_${i}_name`).val());
                         data.append(`plan_${i}_price`, $(`#plan_${i}_price`).val());
                         data.append(`plan_${i}_severity`, $(`#plan_${i}_severity`).val());
@@ -427,7 +429,7 @@
                 case 'payment':
                     data.append("subtitle_payment_methods", $("#subtitle_payment_methods").val());
                     data.append("payment_full_amount", $("#payment_full_amount").val());
-                    for (let i = 1; i <= 3; i++) {
+                    for (let i = 1; i <= 4; i++) {
                         data.append(`payment_${i}_name`, $(`#payment_${i}_name`).val());
                         data.append(`payment_${i}_price`, $(`#payment_${i}_price`).val());
                         data.append(`payment_${i}_description`, $(`#payment_${i}_description`).val());

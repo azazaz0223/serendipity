@@ -52,7 +52,8 @@
                                     <div class="section_video">
                                         <div class="mask"></div>
                                         @forelse ($videos as $video)
-                                            <video poster="" autoplay="true" loop="true" muted="muted" preload="auto" playsinline="true">
+                                            <video poster="" autoplay="true" loop="true" muted="muted"
+                                                preload="auto" playsinline="true">
                                                 <source type="video/mp4" src="{{ $video }}" />
                                             </video>
                                         @empty
@@ -520,9 +521,9 @@
                                                         class="mcb-column-inner mfn-module-wrapper mcb-column-inner-1220ecdb3 mcb-item-spacer-inner">
                                                     </div>
                                                 </div>
-                                                @for ($i = 1; $i <= 3; $i++)
+                                                @for ($i = 1; $i <= 4; $i++)
                                                     <div
-                                                        class="column mcb-column mcb-item-5584d12dd one-third laptop-one-third tablet-one-third mobile-one column_pricing_item pricing_item-style-table">
+                                                        class="column mcb-column mcb-item-5584d12dd one-fourth laptop-one-fourth tablet-one-fourth mobile-one column_pricing_item pricing_item-style-table">
                                                         <div
                                                             class="mcb-column-inner mfn-module-wrapper mcb-column-inner-5584d12dd mcb-item-pricing_item-inner">
                                                             <div class="pricing-box pricing-box-table">
@@ -714,9 +715,9 @@
                                                                 class="mcb-column-inner mfn-module-wrapper mcb-column-inner-f96aa8398 mcb-item-spacer-inner">
                                                             </div>
                                                         </div>
-                                                        @for ($i = 1; $i <= 3; $i++)
+                                                        @for ($i = 1; $i <= 4; $i++)
                                                             <div
-                                                                class="column mcb-column mcb-item-b2b71ec0a one-third laptop-one-third tablet-one-third mobile-one-third column_column mfn-icon-box mfn-icon-box-box-scale">
+                                                                class="column mcb-column mcb-item-b2b71ec0a one-fourth laptop-one-fourth tablet-one-fourth mobile-one-fourth column_column mfn-icon-box mfn-icon-box-box-scale">
                                                                 <div
                                                                     class="mcb-column-inner mfn-module-wrapper mcb-column-inner-b2b71ec0a mcb-item-column-inner">
                                                                     <div class="column_attr mfn-inline-editor clearfix">

@@ -41,7 +41,7 @@ class IndexSettingService
 
             case 'plan':
                 $data['subtitle_suitable_aligners'] = $request['subtitle_suitable_aligners'];
-                for ($i = 1; $i <= 3; $i++) {
+                for ($i = 1; $i <= 4; $i++) {
                     $data["plan_{$i}_name"] = $request["plan_{$i}_name"];
                     $data["plan_{$i}_price"] = $request["plan_{$i}_price"];
                     $data["plan_{$i}_severity"] = $request["plan_{$i}_severity"];
@@ -54,7 +54,7 @@ class IndexSettingService
             case 'payment':
                 $data['subtitle_payment_methods'] = $request['subtitle_payment_methods'];
                 $data['payment_full_amount'] = $request['payment_full_amount'];
-                for ($i = 1; $i <= 3; $i++) {
+                for ($i = 1; $i <= 4; $i++) {
                     $data["payment_{$i}_name"] = $request["payment_{$i}_name"];
                     $data["payment_{$i}_price"] = $request["payment_{$i}_price"];
                     $data["payment_{$i}_description"] = $request["payment_{$i}_description"];
