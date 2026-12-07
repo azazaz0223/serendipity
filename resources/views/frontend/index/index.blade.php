@@ -524,498 +524,500 @@
                                                 @for ($i = 1; $i <= 3; $i++)
                                                     <div
                                                         class="column mcb-column mcb-item-5584d12dd one-third laptop-one-third tablet-one-third mobile-one column_pricing_item pricing_item-style-table">
-                                                    </div>
-                                                    {{-- <div
+                                                        {{-- <div
                                                         class="column mcb-column mcb-item-5584d12dd one-fourth laptop-one-fourth tablet-one-fourth mobile-one column_pricing_item pricing_item-style-table"> --}}
-                                                    <div
-                                                        class="mcb-column-inner mfn-module-wrapper mcb-column-inner-5584d12dd mcb-item-pricing_item-inner">
-                                                        <div class="pricing-box pricing-box-table">
-                                                            <div class="plan-header">
-                                                                <h3 class="title">
-                                                                    <span
-                                                                        style="color:#cb1a1d;font-weight:normal">SERENDIPITY</span>
-                                                                    {{ $indexSetting["plan_{$i}_name"] }}
-                                                                </h3>
-                                                            </div>
-                                                            <div class="plan-inside">
-                                                                <ul>
-                                                                    <li>{{ $indexSetting["plan_{$i}_price"] }}</li>
-                                                                    <li>{{ $indexSetting["plan_{$i}_severity"] }}</li>
-                                                                    <li>{{ $indexSetting["plan_{$i}_region"] }}</li>
-                                                                    <li>{{ $indexSetting["plan_{$i}_treatment"] }}</li>
-                                                                    <li>{{ $indexSetting["plan_{$i}_description"] }}
-                                                                    </li>
-                                                                </ul>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                            </div>
-                                            @endfor
-                                            <div
-                                                class="column mcb-column mcb-item-fae688c74 one laptop-one tablet-one mobile-one column_spacer">
-                                                <div
-                                                    class="mcb-column-inner mfn-module-wrapper mcb-column-inner-fae688c74 mcb-item-spacer-inner">
-                                                </div>
-                                            </div>
-                                            <div
-                                                class="column mcb-column mcb-item-377037750 one laptop-one tablet-one mobile-one column_button">
-                                                <div
-                                                    class="mcb-column-inner mfn-module-wrapper mcb-column-inner-377037750 mcb-item-button-inner">
-                                                    <a class="button  button_right button_size_4"
-                                                        href="{{ route('frontend.evaluationForm.index') }}"
-                                                        title="">
-                                                        <span class="button_icon"><i class="icon-right-dir"
-                                                                aria-hidden="true"></i></span>
-                                                        <span class="button_label">立即免費線上評估 </span>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                            <div
-                                                class="column mcb-column mcb-item-cae7ecdc9 one laptop-one tablet-one mobile-one column_spacer">
-                                                <div
-                                                    class="mcb-column-inner mfn-module-wrapper mcb-column-inner-cae7ecdc9 mcb-item-spacer-inner">
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                            </div>
-                            <div class="section-decoration bottom"
-                                style="background-image:url({{ asset('images/frontend/icon/footer_curve.svg') }});height:px">
-                            </div>
-                            </section>
-
-                            {{-- 付款方式 --}}
-                            <section
-                                class="section mcb-section mfn-default-section mcb-section-e8c02388d  no-margin-v default-width">
-                                <div class="mcb-background-overlay"></div>
-                                <div
-                                    class="section_wrapper mfn-wrapper-for-wraps mcb-section-inner mcb-section-inner-e8c02388d">
-                                    <div class="wrap mcb-wrap mcb-wrap-44e4629c1 five-sixth tablet-one laptop-one mobile-one clearfix"
-                                        data-desktop-col="five-sixth" data-laptop-col="laptop-one"
-                                        data-tablet-col="tablet-one" data-mobile-col="mobile-one">
-                                        <div
-                                            class="mcb-wrap-inner mcb-wrap-inner-44e4629c1 mfn-module-wrapper mfn-wrapper-for-wraps">
-                                            <div class="mcb-wrap-background-overlay"></div>
-                                            <div
-                                                class="column mcb-column mcb-item-241a5c72e one laptop-one tablet-one mobile-one column_heading">
-                                                <div
-                                                    class="mcb-column-inner mfn-module-wrapper mcb-column-inner-241a5c72e mcb-item-heading-inner">
-                                                    <h2 class="title">依照您喜歡的方式付款</h2>
-                                                </div>
-                                            </div>
-                                            <div
-                                                class="column mcb-column mcb-item-4a780cc3f one laptop-one tablet-one mobile-one column_spacer">
-                                                <div
-                                                    class="mcb-column-inner mfn-module-wrapper mcb-column-inner-4a780cc3f mcb-item-spacer-inner">
-                                                </div>
-                                            </div>
-                                            <div
-                                                class="column mcb-column mcb-item-31a839e25 one laptop-one tablet-one mobile-one column_column">
-                                                <div
-                                                    class="mcb-column-inner mfn-module-wrapper mcb-column-inner-31a839e25 mcb-item-column-inner">
-                                                    <div class="column_attr mfn-inline-editor clearfix">
-                                                        {{ $indexSetting->subtitle_payment_methods }}
-                                                    </div>
-                                                </div>
-                                            </div>
-                                            <div
-                                                class="column mcb-column mcb-item-e26956142 one laptop-one tablet-one mobile-one column_spacer">
-                                                <div
-                                                    class="mcb-column-inner mfn-module-wrapper mcb-column-inner-e26956142 mcb-item-spacer-inner">
-                                                </div>
-                                            </div>
-                                            <div class="wrap mcb-wrap mcb-wrap-055e9c279 one-third tablet-one-third laptop-one-third mobile-one animate mfn-nested-wrap clearfix"
-                                                data-desktop-col="one-third" data-laptop-col="laptop-one-third"
-                                                data-tablet-col="tablet-one-third" data-mobile-col="mobile-one"
-                                                data-anim-type="fadeInUp">
-                                                <div
-                                                    class="mcb-wrap-inner mcb-wrap-inner-055e9c279 mfn-module-wrapper mfn-wrapper-for-wraps mfn-icon-box mfn-icon-box-box-scale">
-                                                    <div class="mcb-wrap-background-overlay"></div>
-                                                    <div
-                                                        class="column mcb-column mcb-item-e3ebb5828 one laptop-one tablet-one mobile-one column_heading">
                                                         <div
-                                                            class="mcb-column-inner mfn-module-wrapper mcb-column-inner-e3ebb5828 mcb-item-heading-inner">
-                                                            <h4 class="title py-2"
-                                                                style="background-color: #ffe0e0;border-radius: 10px;">
-                                                                一次付清</h4>
-                                                        </div>
-                                                    </div>
-                                                    <div
-                                                        class="column mcb-column mcb-item-e40391757 one laptop-one tablet-one mobile-one column_spacer">
-                                                        <div
-                                                            class="mcb-column-inner mfn-module-wrapper mcb-column-inner-e40391757 mcb-item-spacer-inner">
-                                                        </div>
-                                                    </div>
-                                                    <div
-                                                        class="column mcb-column mcb-item-ff0bfc5c8 one laptop-one tablet-one mobile-one column_image">
-                                                        <div
-                                                            class="mcb-column-inner mfn-module-wrapper mcb-column-inner-ff0bfc5c8 mcb-item-image-inner">
-                                                            <div
-                                                                class="image_frame image_item no_link scale-with-grid alignnone no_border svg">
-                                                                <div class="image_wrapper ">
-                                                                    <img src="{{ asset('images/frontend/icon/serendipity_red.svg') }}"
-                                                                        class="scale-with-grid" decoding="async"
-                                                                        loading="lazy" />
+                                                            class="mcb-column-inner mfn-module-wrapper mcb-column-inner-5584d12dd mcb-item-pricing_item-inner">
+                                                            <div class="pricing-box pricing-box-table">
+                                                                <div class="plan-header">
+                                                                    <h3 class="title">
+                                                                        <span
+                                                                            style="color:#cb1a1d;font-weight:normal">SERENDIPITY</span>
+                                                                        {{ $indexSetting["plan_{$i}_name"] }}
+                                                                    </h3>
+                                                                </div>
+                                                                <div class="plan-inside">
+                                                                    <ul>
+                                                                        <li>{{ $indexSetting["plan_{$i}_price"] }}</li>
+                                                                        <li>{{ $indexSetting["plan_{$i}_severity"] }}</li>
+                                                                        <li>{{ $indexSetting["plan_{$i}_region"] }}</li>
+                                                                        <li>{{ $indexSetting["plan_{$i}_treatment"] }}</li>
+                                                                        <li>{{ $indexSetting["plan_{$i}_description"] }}
+                                                                        </li>
+                                                                    </ul>
                                                                 </div>
                                                             </div>
                                                         </div>
                                                     </div>
+                                                @endfor
+                                                <div
+                                                    class="column mcb-column mcb-item-fae688c74 one laptop-one tablet-one mobile-one column_spacer">
                                                     <div
-                                                        class="column mcb-column mcb-item-f00eee224 one laptop-one tablet-one mobile-one column_spacer">
-                                                        <div
-                                                            class="mcb-column-inner mfn-module-wrapper mcb-column-inner-f00eee224 mcb-item-spacer-inner">
+                                                        class="mcb-column-inner mfn-module-wrapper mcb-column-inner-fae688c74 mcb-item-spacer-inner">
+                                                    </div>
+                                                </div>
+                                                <div
+                                                    class="column mcb-column mcb-item-377037750 one laptop-one tablet-one mobile-one column_button">
+                                                    <div
+                                                        class="mcb-column-inner mfn-module-wrapper mcb-column-inner-377037750 mcb-item-button-inner">
+                                                        <a class="button  button_right button_size_4"
+                                                            href="{{ route('frontend.evaluationForm.index') }}"
+                                                            title="">
+                                                            <span class="button_icon"><i class="icon-right-dir"
+                                                                    aria-hidden="true"></i></span>
+                                                            <span class="button_label">立即免費線上評估 </span>
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                                <div
+                                                    class="column mcb-column mcb-item-cae7ecdc9 one laptop-one tablet-one mobile-one column_spacer">
+                                                    <div
+                                                        class="mcb-column-inner mfn-module-wrapper mcb-column-inner-cae7ecdc9 mcb-item-spacer-inner">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="section-decoration bottom"
+                                        style="background-image:url({{ asset('images/frontend/icon/footer_curve.svg') }});height:px">
+                                    </div>
+                                </section>
+
+                                {{-- 付款方式 --}}
+                                <section
+                                    class="section mcb-section mfn-default-section mcb-section-e8c02388d  no-margin-v default-width">
+                                    <div class="mcb-background-overlay"></div>
+                                    <div
+                                        class="section_wrapper mfn-wrapper-for-wraps mcb-section-inner mcb-section-inner-e8c02388d">
+                                        <div class="wrap mcb-wrap mcb-wrap-44e4629c1 five-sixth tablet-one laptop-one mobile-one clearfix"
+                                            data-desktop-col="five-sixth" data-laptop-col="laptop-one"
+                                            data-tablet-col="tablet-one" data-mobile-col="mobile-one">
+                                            <div
+                                                class="mcb-wrap-inner mcb-wrap-inner-44e4629c1 mfn-module-wrapper mfn-wrapper-for-wraps">
+                                                <div class="mcb-wrap-background-overlay"></div>
+                                                <div
+                                                    class="column mcb-column mcb-item-241a5c72e one laptop-one tablet-one mobile-one column_heading">
+                                                    <div
+                                                        class="mcb-column-inner mfn-module-wrapper mcb-column-inner-241a5c72e mcb-item-heading-inner">
+                                                        <h2 class="title">依照您喜歡的方式付款</h2>
+                                                    </div>
+                                                </div>
+                                                <div
+                                                    class="column mcb-column mcb-item-4a780cc3f one laptop-one tablet-one mobile-one column_spacer">
+                                                    <div
+                                                        class="mcb-column-inner mfn-module-wrapper mcb-column-inner-4a780cc3f mcb-item-spacer-inner">
+                                                    </div>
+                                                </div>
+                                                <div
+                                                    class="column mcb-column mcb-item-31a839e25 one laptop-one tablet-one mobile-one column_column">
+                                                    <div
+                                                        class="mcb-column-inner mfn-module-wrapper mcb-column-inner-31a839e25 mcb-item-column-inner">
+                                                        <div class="column_attr mfn-inline-editor clearfix">
+                                                            {{ $indexSetting->subtitle_payment_methods }}
                                                         </div>
                                                     </div>
+                                                </div>
+                                                <div
+                                                    class="column mcb-column mcb-item-e26956142 one laptop-one tablet-one mobile-one column_spacer">
                                                     <div
-                                                        class="column mcb-column mcb-item-1185c2277 one laptop-one tablet-one mobile-one column_column">
+                                                        class="mcb-column-inner mfn-module-wrapper mcb-column-inner-e26956142 mcb-item-spacer-inner">
+                                                    </div>
+                                                </div>
+                                                <div class="wrap mcb-wrap mcb-wrap-055e9c279 one-third tablet-one-third laptop-one-third mobile-one animate mfn-nested-wrap clearfix"
+                                                    data-desktop-col="one-third" data-laptop-col="laptop-one-third"
+                                                    data-tablet-col="tablet-one-third" data-mobile-col="mobile-one"
+                                                    data-anim-type="fadeInUp">
+                                                    <div
+                                                        class="mcb-wrap-inner mcb-wrap-inner-055e9c279 mfn-module-wrapper mfn-wrapper-for-wraps mfn-icon-box mfn-icon-box-box-scale">
+                                                        <div class="mcb-wrap-background-overlay"></div>
                                                         <div
-                                                            class="mcb-column-inner mfn-module-wrapper mcb-column-inner-1185c2277 mcb-item-column-inner">
-                                                            <div class="column_attr mfn-inline-editor clearfix">
-                                                                {!! nl2br(e($indexSetting->payment_full_amount)) !!}
+                                                            class="column mcb-column mcb-item-e3ebb5828 one laptop-one tablet-one mobile-one column_heading">
+                                                            <div
+                                                                class="mcb-column-inner mfn-module-wrapper mcb-column-inner-e3ebb5828 mcb-item-heading-inner">
+                                                                <h4 class="title py-2"
+                                                                    style="background-color: #ffe0e0;border-radius: 10px;">
+                                                                    一次付清</h4>
+                                                            </div>
+                                                        </div>
+                                                        <div
+                                                            class="column mcb-column mcb-item-e40391757 one laptop-one tablet-one mobile-one column_spacer">
+                                                            <div
+                                                                class="mcb-column-inner mfn-module-wrapper mcb-column-inner-e40391757 mcb-item-spacer-inner">
+                                                            </div>
+                                                        </div>
+                                                        <div
+                                                            class="column mcb-column mcb-item-ff0bfc5c8 one laptop-one tablet-one mobile-one column_image">
+                                                            <div
+                                                                class="mcb-column-inner mfn-module-wrapper mcb-column-inner-ff0bfc5c8 mcb-item-image-inner">
+                                                                <div
+                                                                    class="image_frame image_item no_link scale-with-grid alignnone no_border svg">
+                                                                    <div class="image_wrapper ">
+                                                                        <img src="{{ asset('images/frontend/icon/serendipity_red.svg') }}"
+                                                                            class="scale-with-grid" decoding="async"
+                                                                            loading="lazy" />
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div
+                                                            class="column mcb-column mcb-item-f00eee224 one laptop-one tablet-one mobile-one column_spacer">
+                                                            <div
+                                                                class="mcb-column-inner mfn-module-wrapper mcb-column-inner-f00eee224 mcb-item-spacer-inner">
+                                                            </div>
+                                                        </div>
+                                                        <div
+                                                            class="column mcb-column mcb-item-1185c2277 one laptop-one tablet-one mobile-one column_column">
+                                                            <div
+                                                                class="mcb-column-inner mfn-module-wrapper mcb-column-inner-1185c2277 mcb-item-column-inner">
+                                                                <div class="column_attr mfn-inline-editor clearfix">
+                                                                    {!! nl2br(e($indexSetting->payment_full_amount)) !!}
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div
+                                                            class="column mcb-column mcb-item-90bdfcb21 one laptop-one tablet-one mobile-one column_spacer">
+                                                            <div
+                                                                class="mcb-column-inner mfn-module-wrapper mcb-column-inner-90bdfcb21 mcb-item-spacer-inner">
+                                                            </div>
+                                                        </div>
+                                                        <div
+                                                            class="column mcb-column mcb-item-9493863a9 one laptop-one tablet-one mobile-one column_button">
+                                                            <div
+                                                                class="mcb-column-inner mfn-module-wrapper mcb-column-inner-9493863a9 mcb-item-button-inner">
+                                                                <a class="button button_right button_full_width button_size_2"
+                                                                    href="{{ route('frontend.evaluationForm.index') }}"
+                                                                    title="">
+                                                                    <span class="button_icon"><i class="icon-right-dir"
+                                                                            aria-hidden="true"></i></span>
+                                                                    <span class="button_label">立即免費線上評估 </span>
+                                                                </a>
                                                             </div>
                                                         </div>
                                                     </div>
+                                                </div>
+                                                <div class="wrap mcb-wrap mcb-wrap-02eece4a6 two-third tablet-two-third laptop-two-third mobile-one animate mfn-nested-wrap clearfix"
+                                                    data-desktop-col="two-third" data-laptop-col="laptop-two-third"
+                                                    data-tablet-col="tablet-two-third" data-mobile-col="mobile-one"
+                                                    data-anim-type="fadeInUp">
                                                     <div
-                                                        class="column mcb-column mcb-item-90bdfcb21 one laptop-one tablet-one mobile-one column_spacer">
+                                                        class="mcb-wrap-inner mcb-wrap-inner-02eece4a6 mfn-module-wrapper mfn-wrapper-for-wraps mfn-icon-box mfn-icon-box-box-scale">
+                                                        <div class="mcb-wrap-background-overlay"></div>
                                                         <div
-                                                            class="mcb-column-inner mfn-module-wrapper mcb-column-inner-90bdfcb21 mcb-item-spacer-inner">
+                                                            class="column mcb-column mcb-item-fd94300ad one laptop-one tablet-one mobile-one column_heading">
+                                                            <div
+                                                                class="mcb-column-inner mfn-module-wrapper mcb-column-inner-fd94300ad mcb-item-heading-inner">
+                                                                <h4 class="title py-2"
+                                                                    style="background-color: #ffe0e0;border-radius: 10px;">
+                                                                    分期付款</h4>
+                                                            </div>
                                                         </div>
-                                                    </div>
-                                                    <div
-                                                        class="column mcb-column mcb-item-9493863a9 one laptop-one tablet-one mobile-one column_button">
                                                         <div
-                                                            class="mcb-column-inner mfn-module-wrapper mcb-column-inner-9493863a9 mcb-item-button-inner">
-                                                            <a class="button button_right button_full_width button_size_2"
-                                                                href="{{ route('frontend.evaluationForm.index') }}"
-                                                                title="">
-                                                                <span class="button_icon"><i class="icon-right-dir"
-                                                                        aria-hidden="true"></i></span>
-                                                                <span class="button_label">立即免費線上評估 </span>
-                                                            </a>
+                                                            class="column mcb-column mcb-item-f96aa8398 one laptop-one tablet-one mobile-five-sixth column_spacer">
+                                                            <div
+                                                                class="mcb-column-inner mfn-module-wrapper mcb-column-inner-f96aa8398 mcb-item-spacer-inner">
+                                                            </div>
+                                                        </div>
+                                                        @for ($i = 1; $i <= 3; $i++)
+                                                            <div
+                                                                class="column mcb-column mcb-item-b2b71ec0a one-third laptop-one-third tablet-one-third mobile-one-third column_column mfn-icon-box mfn-icon-box-box-scale">
+                                                                {{-- <div
+                                                            class="column mcb-column mcb-item-b2b71ec0a one-fourth laptop-one-fourth tablet-one-fourth mobile-one-fourth column_column mfn-icon-box mfn-icon-box-box-scale"> --}}
+                                                                <div
+                                                                    class="mcb-column-inner mfn-module-wrapper mcb-column-inner-b2b71ec0a mcb-item-column-inner">
+                                                                    <div class="column_attr mfn-inline-editor clearfix">
+                                                                        <p class="course">
+                                                                            {{ $indexSetting["payment_{$i}_name"] }}
+                                                                        </p>
+                                                                        <p>
+                                                                            <span
+                                                                                style="font-size: 1.5em; font-weight: bold;">{{ $indexSetting["payment_{$i}_price"] }}</span>
+                                                                        </p>
+                                                                        <p>{{ $indexSetting["payment_{$i}_description"] }}
+                                                                        </p>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        @endfor
+                                                        <div
+                                                            class="column mcb-column mcb-item-7ae5d51cf one laptop-one tablet-one mobile-one column_spacer">
+                                                            <div
+                                                                class="mcb-column-inner mfn-module-wrapper mcb-column-inner-7ae5d51cf mcb-item-spacer-inner">
+                                                            </div>
+                                                        </div>
+                                                        <div
+                                                            class="column mcb-column mcb-item-7931d2534 one laptop-one tablet-one mobile-one column_button">
+                                                            <div
+                                                                class="mcb-column-inner mfn-module-wrapper mcb-column-inner-7931d2534 mcb-item-button-inner">
+                                                                <a class="button button_right button_full_width button_size_2"
+                                                                    href="{{ route('frontend.evaluationForm.index') }}"
+                                                                    title="">
+                                                                    <span class="button_icon"><i class="icon-right-dir"
+                                                                            aria-hidden="true"></i></span>
+                                                                    <span class="button_label">立即免費線上評估 </span>
+                                                                </a>
+                                                            </div>
                                                         </div>
                                                     </div>
                                                 </div>
                                             </div>
-                                            <div class="wrap mcb-wrap mcb-wrap-02eece4a6 two-third tablet-two-third laptop-two-third mobile-one animate mfn-nested-wrap clearfix"
-                                                data-desktop-col="two-third" data-laptop-col="laptop-two-third"
-                                                data-tablet-col="tablet-two-third" data-mobile-col="mobile-one"
-                                                data-anim-type="fadeInUp">
+                                        </div>
+                                    </div>
+                                    <div class="section-decoration bottom"
+                                        style="background-image:url({{ asset('images/frontend/icon/curve_pink2.svg') }});height:px">
+                                    </div>
+                                </section>
+
+                                {{-- 診療心得分享 --}}
+                                <section
+                                    class="section mcb-section mfn-default-section mcb-section-dc070afcd no-margin-v default-width">
+                                    <div class="mcb-background-overlay"></div>
+                                    <div
+                                        class="section_wrapper mfn-wrapper-for-wraps mcb-section-inner mcb-section-inner-dc070afcd">
+                                        <div class="wrap mcb-wrap mcb-wrap-aa0f80cd0 one tablet-one laptop-one mobile-one clearfix"
+                                            data-desktop-col="one" data-laptop-col="laptop-one"
+                                            data-tablet-col="tablet-one" data-mobile-col="mobile-one">
+                                            <div
+                                                class="mcb-wrap-inner mcb-wrap-inner-aa0f80cd0 mfn-module-wrapper mfn-wrapper-for-wraps">
+                                                <div class="mcb-wrap-background-overlay"></div>
                                                 <div
-                                                    class="mcb-wrap-inner mcb-wrap-inner-02eece4a6 mfn-module-wrapper mfn-wrapper-for-wraps mfn-icon-box mfn-icon-box-box-scale">
+                                                    class="column mcb-column mcb-item-5ecce5879 one laptop-one tablet-one mobile-one column_image mfn-item-inline mfn-column-absolute">
+                                                    <div
+                                                        class="mcb-column-inner mfn-module-wrapper mcb-column-inner-5ecce5879 mcb-item-image-inner">
+                                                        <div
+                                                            class="image_frame image_item no_link scale-with-grid alignnone no_border mfn-mask-shape circle">
+                                                            <div class="image_wrapper">
+                                                                <img width="800" height="800"
+                                                                    src="{{ asset('images/frontend/share_experience1.jpg') }}"
+                                                                    class="scale-with-grid"
+                                                                    style="-webkit-mask-size:contain;-webkit-mask-position:center center;"
+                                                                    decoding="async" loading="lazy"
+                                                                    sizes="auto, (max-width:767px) 480px, (max-width:800px) 100vw, 800px" />
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div
+                                                    class="column mcb-column mcb-item-707144d42 one laptop-one tablet-one mobile-one column_image mfn-item-inline mfn-column-absolute">
+                                                    <div
+                                                        class="mcb-column-inner mfn-module-wrapper mcb-column-inner-707144d42 mcb-item-image-inner">
+                                                        <div
+                                                            class="image_frame image_item no_link scale-with-grid alignnone no_border mfn-mask-shape circle">
+                                                            <div class="image_wrapper">
+                                                                <img width="800" height="800"
+                                                                    src="{{ asset('images/frontend/share_experience2.jpg') }}"
+                                                                    class="scale-with-grid"
+                                                                    style="-webkit-mask-size:contain;-webkit-mask-position:center center;"
+                                                                    decoding="async" loading="lazy"
+                                                                    sizes="auto, (max-width:767px) 480px, (max-width:800px) 100vw, 800px" />
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div
+                                                    class="column mcb-column mcb-item-81554a23b one laptop-one tablet-one mobile-one column_image mfn-item-inline mfn-column-absolute">
+                                                    <div
+                                                        class="mcb-column-inner mfn-module-wrapper mcb-column-inner-81554a23b mcb-item-image-inner">
+                                                        <div
+                                                            class="image_frame image_item no_link scale-with-grid alignnone no_border mfn-mask-shape circle">
+                                                            <div class="image_wrapper">
+                                                                <img width="800" height="800"
+                                                                    src="{{ asset('images/frontend/share_experience3.jpg') }}"
+                                                                    class="scale-with-grid"
+                                                                    style="-webkit-mask-size:contain;-webkit-mask-position:center center;"
+                                                                    decoding="async" loading="lazy"
+                                                                    sizes="auto, (max-width:767px) 480px, (max-width:800px) 100vw, 800px" />
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div
+                                                    class="column mcb-column mcb-item-593f5f5a2 one laptop-one tablet-one mobile-one column_image">
+                                                    <div
+                                                        class="mcb-column-inner mfn-module-wrapper mcb-column-inner-593f5f5a2 mcb-item-image-inner">
+                                                        <div
+                                                            class="image_frame image_item no_link scale-with-grid alignnone no_border svg">
+                                                            <div class="image_wrapper">
+                                                                <img src="{{ asset('images/frontend/serendipity_blk.svg') }}"
+                                                                    class="scale-with-grid" alt=""
+                                                                    decoding="async" loading="lazy" />
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div
+                                                    class="column mcb-column mcb-item-829c9b07a one laptop-one tablet-one mobile-one column_spacer">
+                                                    <div
+                                                        class="mcb-column-inner mfn-module-wrapper mcb-column-inner-829c9b07a mcb-item-spacer-inner">
+                                                    </div>
+                                                </div>
+                                                <div
+                                                    class="column mcb-column mcb-item-650edaf0a one laptop-one tablet-one mobile-one column_heading">
+                                                    <div
+                                                        class="mcb-column-inner mfn-module-wrapper mcb-column-inner-650edaf0a mcb-item-heading-inner">
+                                                        <h2 class="title">讓您輕鬆變美０負擔</h2>
+                                                    </div>
+                                                </div>
+                                                <div
+                                                    class="column mcb-column mcb-item-7896cab18 one laptop-one tablet-one mobile-one column_spacer">
+                                                    <div
+                                                        class="mcb-column-inner mfn-module-wrapper mcb-column-inner-7896cab18 mcb-item-spacer-inner">
+                                                    </div>
+                                                </div>
+                                                <div
+                                                    class="column mcb-column mcb-item-ef8190a54 one laptop-one tablet-one mobile-one column_column  hide-mobile">
+                                                    <div
+                                                        class="mcb-column-inner mfn-module-wrapper mcb-column-inner-ef8190a54 mcb-item-column-inner">
+                                                        <div class="column_attr mfn-inline-editor clearfix">
+                                                            <p>牙齒矯正除了美觀外，更重要的是能擁有一排健康的牙齒並且容易清潔護理。<br />二次矯正、門牙縫過大、咬合不正再也不用擔心笑起來不好看了！
+                                                            </p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div
+                                                    class="column mcb-column mcb-item-qkfi12b5j one laptop-one tablet-one mobile-one column_column  hide-desktop hide-laptop hide-tablet">
+                                                    <div
+                                                        class="mcb-column-inner mfn-module-wrapper mcb-column-inner-qkfi12b5j mcb-item-column-inner">
+                                                        <div class="column_attr mfn-inline-editor clearfix">
+                                                            <p>牙齒矯正除了美觀外，<br />更重要的是能擁有一排健康的牙齒並且容易清潔護理。<br />二次矯正、門牙縫過大、咬合不正<br />再也不用擔心笑起來不好看了！
+                                                            </p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </section>
+                                <section
+                                    class="section mcb-section mfn-default-section mcb-section-1996e98fe default-width">
+                                    <div class="mcb-background-overlay"></div>
+                                    <div
+                                        class="section_wrapper mfn-wrapper-for-wraps mcb-section-inner mcb-section-inner-1996e98fe">
+                                        @foreach ($share_experiences as $share_experience)
+                                            <div class="wrap mcb-wrap mcb-wrap-853a7d25e one-third tablet-one-third laptop-one-third mobile-one clearfix"
+                                                data-desktop-col="one-third" data-laptop-col="laptop-one-third"
+                                                data-tablet-col="tablet-one-third" data-mobile-col="mobile-one">
+                                                <div
+                                                    class="mcb-wrap-inner mcb-wrap-inner-853a7d25e mfn-module-wrapper mfn-wrapper-for-wraps">
                                                     <div class="mcb-wrap-background-overlay"></div>
-                                                    <div
-                                                        class="column mcb-column mcb-item-fd94300ad one laptop-one tablet-one mobile-one column_heading">
-                                                        <div
-                                                            class="mcb-column-inner mfn-module-wrapper mcb-column-inner-fd94300ad mcb-item-heading-inner">
-                                                            <h4 class="title py-2"
-                                                                style="background-color: #ffe0e0;border-radius: 10px;">
-                                                                分期付款</h4>
-                                                        </div>
-                                                    </div>
-                                                    <div
-                                                        class="column mcb-column mcb-item-f96aa8398 one laptop-one tablet-one mobile-five-sixth column_spacer">
-                                                        <div
-                                                            class="mcb-column-inner mfn-module-wrapper mcb-column-inner-f96aa8398 mcb-item-spacer-inner">
-                                                        </div>
-                                                    </div>
-                                                    @for ($i = 1; $i <= 3; $i++)
-                                                        <div
-                                                            class="column mcb-column mcb-item-b2b71ec0a one-third laptop-one-third tablet-one-third mobile-one-third column_column mfn-icon-box mfn-icon-box-box-scale">
-                                                            {{-- <div
-                                                            class="column mcb-column mcb-item-b2b71ec0a one-fourth laptop-one-fourth tablet-one-fourth mobile-one-fourth column_column mfn-icon-box mfn-icon-box-box-scale"> --}}
+                                                    @foreach ($share_experience as $item)
+                                                        <div class="column mcb-column mcb-item-ed14ce20b one laptop-one tablet-one mobile-one column_column animate quoteitem mfn-transformed"
+                                                            data-anim-type="fadeInUp">
                                                             <div
-                                                                class="mcb-column-inner mfn-module-wrapper mcb-column-inner-b2b71ec0a mcb-item-column-inner">
+                                                                class="mcb-column-inner mfn-module-wrapper mcb-column-inner-ed14ce20b mcb-item-column-inner">
                                                                 <div class="column_attr mfn-inline-editor clearfix">
-                                                                    <p class="course">
-                                                                        {{ $indexSetting["payment_{$i}_name"] }}
+                                                                    <p>
+                                                                        <img class="wp-image-197 size-medium aligncenter"
+                                                                            src="{{ asset($item->avatar) }}"
+                                                                            width="300" height="300">
+                                                                    </p>
+                                                                    <p
+                                                                        style="text-align: center; font-weight: 500; font-size: 1.2em;">
+                                                                        矯正內容：{{ $item->title }}<br>療程時間：{{ $item->treatment_duration }}
                                                                     </p>
                                                                     <p>
-                                                                        <span
-                                                                            style="font-size: 1.5em; font-weight: bold;">{{ $indexSetting["payment_{$i}_price"] }}</span>
-                                                                    </p>
-                                                                    <p>{{ $indexSetting["payment_{$i}_description"] }}
+                                                                        {{ $item->experience }}
                                                                     </p>
                                                                 </div>
                                                             </div>
                                                         </div>
-                                                    @endfor
-                                                    <div
-                                                        class="column mcb-column mcb-item-7ae5d51cf one laptop-one tablet-one mobile-one column_spacer">
-                                                        <div
-                                                            class="mcb-column-inner mfn-module-wrapper mcb-column-inner-7ae5d51cf mcb-item-spacer-inner">
-                                                        </div>
-                                                    </div>
-                                                    <div
-                                                        class="column mcb-column mcb-item-7931d2534 one laptop-one tablet-one mobile-one column_button">
-                                                        <div
-                                                            class="mcb-column-inner mfn-module-wrapper mcb-column-inner-7931d2534 mcb-item-button-inner">
-                                                            <a class="button button_right button_full_width button_size_2"
-                                                                href="{{ route('frontend.evaluationForm.index') }}"
-                                                                title="">
-                                                                <span class="button_icon"><i class="icon-right-dir"
-                                                                        aria-hidden="true"></i></span>
-                                                                <span class="button_label">立即免費線上評估 </span>
-                                                            </a>
-                                                        </div>
-                                                    </div>
+                                                    @endforeach
                                                 </div>
                                             </div>
-                                        </div>
+                                        @endforeach
                                     </div>
-                                </div>
-                                <div class="section-decoration bottom"
-                                    style="background-image:url({{ asset('images/frontend/icon/curve_pink2.svg') }});height:px">
-                                </div>
-                            </section>
+                                    <div class="section-decoration bottom"
+                                        style="background-image:url({{ asset('images/frontend/icon/curve_wht.svg') }});height:px">
+                                    </div>
+                                </section>
 
-                            {{-- 診療心得分享 --}}
-                            <section
-                                class="section mcb-section mfn-default-section mcb-section-dc070afcd no-margin-v default-width">
-                                <div class="mcb-background-overlay"></div>
-                                <div
-                                    class="section_wrapper mfn-wrapper-for-wraps mcb-section-inner mcb-section-inner-dc070afcd">
-                                    <div class="wrap mcb-wrap mcb-wrap-aa0f80cd0 one tablet-one laptop-one mobile-one clearfix"
-                                        data-desktop-col="one" data-laptop-col="laptop-one" data-tablet-col="tablet-one"
-                                        data-mobile-col="mobile-one">
-                                        <div
-                                            class="mcb-wrap-inner mcb-wrap-inner-aa0f80cd0 mfn-module-wrapper mfn-wrapper-for-wraps">
-                                            <div class="mcb-wrap-background-overlay"></div>
+                                {{-- Q&A --}}
+                                <section
+                                    class="section mcb-section mfn-default-section mcb-section-358lq5sqs  no-margin-v default-width">
+                                    <div class="mcb-background-overlay"></div>
+                                    <div
+                                        class="section_wrapper mfn-wrapper-for-wraps mcb-section-inner mcb-section-inner-358lq5sqs">
+                                        <div class="wrap mcb-wrap mcb-wrap-t54xnlplo one tablet-one laptop-one mobile-one clearfix"
+                                            data-desktop-col="one" data-laptop-col="laptop-one"
+                                            data-tablet-col="tablet-one" data-mobile-col="mobile-one">
                                             <div
-                                                class="column mcb-column mcb-item-5ecce5879 one laptop-one tablet-one mobile-one column_image mfn-item-inline mfn-column-absolute">
-                                                <div
-                                                    class="mcb-column-inner mfn-module-wrapper mcb-column-inner-5ecce5879 mcb-item-image-inner">
-                                                    <div
-                                                        class="image_frame image_item no_link scale-with-grid alignnone no_border mfn-mask-shape circle">
-                                                        <div class="image_wrapper">
-                                                            <img width="800" height="800"
-                                                                src="{{ asset('images/frontend/share_experience1.jpg') }}"
-                                                                class="scale-with-grid"
-                                                                style="-webkit-mask-size:contain;-webkit-mask-position:center center;"
-                                                                decoding="async" loading="lazy"
-                                                                sizes="auto, (max-width:767px) 480px, (max-width:800px) 100vw, 800px" />
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                            <div
-                                                class="column mcb-column mcb-item-707144d42 one laptop-one tablet-one mobile-one column_image mfn-item-inline mfn-column-absolute">
-                                                <div
-                                                    class="mcb-column-inner mfn-module-wrapper mcb-column-inner-707144d42 mcb-item-image-inner">
-                                                    <div
-                                                        class="image_frame image_item no_link scale-with-grid alignnone no_border mfn-mask-shape circle">
-                                                        <div class="image_wrapper">
-                                                            <img width="800" height="800"
-                                                                src="{{ asset('images/frontend/share_experience2.jpg') }}"
-                                                                class="scale-with-grid"
-                                                                style="-webkit-mask-size:contain;-webkit-mask-position:center center;"
-                                                                decoding="async" loading="lazy"
-                                                                sizes="auto, (max-width:767px) 480px, (max-width:800px) 100vw, 800px" />
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                            <div
-                                                class="column mcb-column mcb-item-81554a23b one laptop-one tablet-one mobile-one column_image mfn-item-inline mfn-column-absolute">
-                                                <div
-                                                    class="mcb-column-inner mfn-module-wrapper mcb-column-inner-81554a23b mcb-item-image-inner">
-                                                    <div
-                                                        class="image_frame image_item no_link scale-with-grid alignnone no_border mfn-mask-shape circle">
-                                                        <div class="image_wrapper">
-                                                            <img width="800" height="800"
-                                                                src="{{ asset('images/frontend/share_experience3.jpg') }}"
-                                                                class="scale-with-grid"
-                                                                style="-webkit-mask-size:contain;-webkit-mask-position:center center;"
-                                                                decoding="async" loading="lazy"
-                                                                sizes="auto, (max-width:767px) 480px, (max-width:800px) 100vw, 800px" />
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                            <div
-                                                class="column mcb-column mcb-item-593f5f5a2 one laptop-one tablet-one mobile-one column_image">
-                                                <div
-                                                    class="mcb-column-inner mfn-module-wrapper mcb-column-inner-593f5f5a2 mcb-item-image-inner">
-                                                    <div
-                                                        class="image_frame image_item no_link scale-with-grid alignnone no_border svg">
-                                                        <div class="image_wrapper">
-                                                            <img src="{{ asset('images/frontend/serendipity_blk.svg') }}"
-                                                                class="scale-with-grid" alt="" decoding="async"
-                                                                loading="lazy" />
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                            <div
-                                                class="column mcb-column mcb-item-829c9b07a one laptop-one tablet-one mobile-one column_spacer">
-                                                <div
-                                                    class="mcb-column-inner mfn-module-wrapper mcb-column-inner-829c9b07a mcb-item-spacer-inner">
-                                                </div>
-                                            </div>
-                                            <div
-                                                class="column mcb-column mcb-item-650edaf0a one laptop-one tablet-one mobile-one column_heading">
-                                                <div
-                                                    class="mcb-column-inner mfn-module-wrapper mcb-column-inner-650edaf0a mcb-item-heading-inner">
-                                                    <h2 class="title">讓您輕鬆變美０負擔</h2>
-                                                </div>
-                                            </div>
-                                            <div
-                                                class="column mcb-column mcb-item-7896cab18 one laptop-one tablet-one mobile-one column_spacer">
-                                                <div
-                                                    class="mcb-column-inner mfn-module-wrapper mcb-column-inner-7896cab18 mcb-item-spacer-inner">
-                                                </div>
-                                            </div>
-                                            <div
-                                                class="column mcb-column mcb-item-ef8190a54 one laptop-one tablet-one mobile-one column_column  hide-mobile">
-                                                <div
-                                                    class="mcb-column-inner mfn-module-wrapper mcb-column-inner-ef8190a54 mcb-item-column-inner">
-                                                    <div class="column_attr mfn-inline-editor clearfix">
-                                                        <p>牙齒矯正除了美觀外，更重要的是能擁有一排健康的牙齒並且容易清潔護理。<br />二次矯正、門牙縫過大、咬合不正再也不用擔心笑起來不好看了！
-                                                        </p>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                            <div
-                                                class="column mcb-column mcb-item-qkfi12b5j one laptop-one tablet-one mobile-one column_column  hide-desktop hide-laptop hide-tablet">
-                                                <div
-                                                    class="mcb-column-inner mfn-module-wrapper mcb-column-inner-qkfi12b5j mcb-item-column-inner">
-                                                    <div class="column_attr mfn-inline-editor clearfix">
-                                                        <p>牙齒矯正除了美觀外，<br />更重要的是能擁有一排健康的牙齒並且容易清潔護理。<br />二次矯正、門牙縫過大、咬合不正<br />再也不用擔心笑起來不好看了！
-                                                        </p>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </section>
-                            <section class="section mcb-section mfn-default-section mcb-section-1996e98fe default-width">
-                                <div class="mcb-background-overlay"></div>
-                                <div
-                                    class="section_wrapper mfn-wrapper-for-wraps mcb-section-inner mcb-section-inner-1996e98fe">
-                                    @foreach ($share_experiences as $share_experience)
-                                        <div class="wrap mcb-wrap mcb-wrap-853a7d25e one-third tablet-one-third laptop-one-third mobile-one clearfix"
-                                            data-desktop-col="one-third" data-laptop-col="laptop-one-third"
-                                            data-tablet-col="tablet-one-third" data-mobile-col="mobile-one">
-                                            <div
-                                                class="mcb-wrap-inner mcb-wrap-inner-853a7d25e mfn-module-wrapper mfn-wrapper-for-wraps">
+                                                class="mcb-wrap-inner mcb-wrap-inner-t54xnlplo mfn-module-wrapper mfn-wrapper-for-wraps">
                                                 <div class="mcb-wrap-background-overlay"></div>
-                                                @foreach ($share_experience as $item)
-                                                    <div class="column mcb-column mcb-item-ed14ce20b one laptop-one tablet-one mobile-one column_column animate quoteitem mfn-transformed"
-                                                        data-anim-type="fadeInUp">
-                                                        <div
-                                                            class="mcb-column-inner mfn-module-wrapper mcb-column-inner-ed14ce20b mcb-item-column-inner">
-                                                            <div class="column_attr mfn-inline-editor clearfix">
-                                                                <p>
-                                                                    <img class="wp-image-197 size-medium aligncenter"
-                                                                        src="{{ asset($item->avatar) }}" width="300"
-                                                                        height="300">
-                                                                </p>
-                                                                <p
-                                                                    style="text-align: center; font-weight: 500; font-size: 1.2em;">
-                                                                    矯正內容：{{ $item->title }}<br>療程時間：{{ $item->treatment_duration }}
-                                                                </p>
-                                                                <p>
-                                                                    {{ $item->experience }}
-                                                                </p>
+                                                <div
+                                                    class="column mcb-column mcb-item-nhvtzrjc one laptop-one tablet-one mobile-one column_heading">
+                                                    <div
+                                                        class="mcb-column-inner mfn-module-wrapper mcb-column-inner-nhvtzrjc mcb-item-heading-inner">
+                                                        <h2 class="title">你想知道的重要問題</h2>
+                                                    </div>
+                                                </div>
+                                                <div
+                                                    class="column mcb-column mcb-item-1ib10x3jv one laptop-one tablet-one mobile-one column_spacer">
+                                                    <div
+                                                        class="mcb-column-inner mfn-module-wrapper mcb-column-inner-1ib10x3jv mcb-item-spacer-inner">
+                                                    </div>
+                                                </div>
+                                                <div
+                                                    class="column mcb-column mcb-item-chnehlit three-fifth laptop-three-fifth tablet-three-fifth mobile-one column_faq">
+                                                    <div
+                                                        class="mcb-column-inner mfn-module-wrapper mcb-column-inner-chnehlit mcb-item-faq-inner">
+                                                        <div class="faq">
+                                                            <div class="mfn-acc faq_wrapper toggle">
+                                                                @foreach ($questions as $key => $question)
+                                                                    <div class="question" tabindex="0" role="link">
+                                                                        <div class="title">
+                                                                            <span
+                                                                                class="num">{{ $key + 1 }}</span>
+                                                                            <i class="icon-plus acc-icon-plus"
+                                                                                aria-hidden="true"></i>
+                                                                            <i class="icon-minus acc-icon-minus"
+                                                                                aria-hidden="true"></i>{{ $question->title }}
+                                                                        </div>
+                                                                        <div class="answer">
+                                                                            {!! nl2br(e($question->answer)) !!}
+                                                                        </div>
+                                                                    </div>
+                                                                @endforeach
                                                             </div>
                                                         </div>
                                                     </div>
-                                                @endforeach
+                                                </div>
                                             </div>
                                         </div>
-                                    @endforeach
-                                </div>
-                                <div class="section-decoration bottom"
-                                    style="background-image:url({{ asset('images/frontend/icon/curve_wht.svg') }});height:px">
-                                </div>
-                            </section>
-
-                            {{-- Q&A --}}
-                            <section
-                                class="section mcb-section mfn-default-section mcb-section-358lq5sqs  no-margin-v default-width">
-                                <div class="mcb-background-overlay"></div>
-                                <div
-                                    class="section_wrapper mfn-wrapper-for-wraps mcb-section-inner mcb-section-inner-358lq5sqs">
-                                    <div class="wrap mcb-wrap mcb-wrap-t54xnlplo one tablet-one laptop-one mobile-one clearfix"
-                                        data-desktop-col="one" data-laptop-col="laptop-one" data-tablet-col="tablet-one"
-                                        data-mobile-col="mobile-one">
-                                        <div
-                                            class="mcb-wrap-inner mcb-wrap-inner-t54xnlplo mfn-module-wrapper mfn-wrapper-for-wraps">
-                                            <div class="mcb-wrap-background-overlay"></div>
+                                    </div>
+                                </section>
+                                <section
+                                    class="section mcb-section mfn-default-section mcb-section-k553050i4 default-width">
+                                    <div class="mcb-background-overlay"></div>
+                                    <div
+                                        class="section_wrapper mfn-wrapper-for-wraps mcb-section-inner mcb-section-inner-k553050i4">
+                                        <div class="wrap mcb-wrap mcb-wrap-cm2jqeg8n one tablet-one laptop-one mobile-one clearfix"
+                                            data-desktop-col="one" data-laptop-col="laptop-one"
+                                            data-tablet-col="tablet-one" data-mobile-col="mobile-one">
                                             <div
-                                                class="column mcb-column mcb-item-nhvtzrjc one laptop-one tablet-one mobile-one column_heading">
+                                                class="mcb-wrap-inner mcb-wrap-inner-cm2jqeg8n mfn-module-wrapper mfn-wrapper-for-wraps">
+                                                <div class="mcb-wrap-background-overlay"></div>
                                                 <div
-                                                    class="mcb-column-inner mfn-module-wrapper mcb-column-inner-nhvtzrjc mcb-item-heading-inner">
-                                                    <h2 class="title">你想知道的重要問題</h2>
-                                                </div>
-                                            </div>
-                                            <div
-                                                class="column mcb-column mcb-item-1ib10x3jv one laptop-one tablet-one mobile-one column_spacer">
-                                                <div
-                                                    class="mcb-column-inner mfn-module-wrapper mcb-column-inner-1ib10x3jv mcb-item-spacer-inner">
-                                                </div>
-                                            </div>
-                                            <div
-                                                class="column mcb-column mcb-item-chnehlit three-fifth laptop-three-fifth tablet-three-fifth mobile-one column_faq">
-                                                <div
-                                                    class="mcb-column-inner mfn-module-wrapper mcb-column-inner-chnehlit mcb-item-faq-inner">
-                                                    <div class="faq">
-                                                        <div class="mfn-acc faq_wrapper toggle">
-                                                            @foreach ($questions as $key => $question)
-                                                                <div class="question" tabindex="0" role="link">
-                                                                    <div class="title">
-                                                                        <span class="num">{{ $key + 1 }}</span>
-                                                                        <i class="icon-plus acc-icon-plus"
-                                                                            aria-hidden="true"></i>
-                                                                        <i class="icon-minus acc-icon-minus"
-                                                                            aria-hidden="true"></i>{{ $question->title }}
-                                                                    </div>
-                                                                    <div class="answer">
-                                                                        {!! nl2br(e($question->answer)) !!}
-                                                                    </div>
-                                                                </div>
-                                                            @endforeach
-                                                        </div>
+                                                    class="column mcb-column mcb-item-b2qad07y one laptop-one tablet-one mobile-one column_button">
+                                                    <div
+                                                        class="mcb-column-inner mfn-module-wrapper mcb-column-inner-b2qad07y mcb-item-button-inner">
+                                                        <a class="button  button_right button_size_4"
+                                                            href="{{ route('frontend.evaluationForm.index') }}"
+                                                            title="">
+                                                            <span class="button_icon"><i class="icon-right-dir"
+                                                                    aria-hidden="true"></i></span>
+                                                            <span class="button_label">立即免費線上評估 </span>
+                                                        </a>
                                                     </div>
                                                 </div>
                                             </div>
                                         </div>
                                     </div>
-                                </div>
-                            </section>
-                            <section class="section mcb-section mfn-default-section mcb-section-k553050i4 default-width">
-                                <div class="mcb-background-overlay"></div>
-                                <div
-                                    class="section_wrapper mfn-wrapper-for-wraps mcb-section-inner mcb-section-inner-k553050i4">
-                                    <div class="wrap mcb-wrap mcb-wrap-cm2jqeg8n one tablet-one laptop-one mobile-one clearfix"
-                                        data-desktop-col="one" data-laptop-col="laptop-one" data-tablet-col="tablet-one"
-                                        data-mobile-col="mobile-one">
-                                        <div
-                                            class="mcb-wrap-inner mcb-wrap-inner-cm2jqeg8n mfn-module-wrapper mfn-wrapper-for-wraps">
-                                            <div class="mcb-wrap-background-overlay"></div>
-                                            <div
-                                                class="column mcb-column mcb-item-b2qad07y one laptop-one tablet-one mobile-one column_button">
-                                                <div
-                                                    class="mcb-column-inner mfn-module-wrapper mcb-column-inner-b2qad07y mcb-item-button-inner">
-                                                    <a class="button  button_right button_size_4"
-                                                        href="{{ route('frontend.evaluationForm.index') }}"
-                                                        title="">
-                                                        <span class="button_icon"><i class="icon-right-dir"
-                                                                aria-hidden="true"></i></span>
-                                                        <span class="button_label">立即免費線上評估 </span>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </section>
+                                </section>
+                            </div>
                         </div>
+                    </main>
                 </div>
-                </main>
             </div>
-        </div>
-        @include('frontend.layout.footer')
+            @include('frontend.layout.footer')
         </div>
         @include('frontend.layout.slide')
         @include('frontend.layout.jsStyle')
