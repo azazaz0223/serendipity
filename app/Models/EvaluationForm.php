@@ -25,8 +25,8 @@ class EvaluationForm extends Model
     ];
 
     public const STATUS_PENDING = '新填單';
-    public const STATUS_NOT_REPLIED = '追蹤中 (未接)';
-    public const STATUS_CONTACTED = '追蹤中 (考慮中)';
+    public const STATUS_NOT_REPLIED = '致電/訊息未回覆';
+    public const STATUS_CONTACTED = '考慮中';
     public const STATUS_BOOKED = '已預約諮詢';
     public const STATUS_NO_NEED = '不需要';
 

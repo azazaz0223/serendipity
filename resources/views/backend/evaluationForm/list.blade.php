@@ -147,7 +147,7 @@
                                     @case(1)
                                         <td>
                                             <span class="badge rounded-pill bg-warning text-dark bg-opacity-25 fs-6 fw-normal">
-                                                追蹤中 (未接)
+                                                致電/訊息未回覆
                                             </span>
                                         </td>
                                     @break
@@ -155,7 +155,7 @@
                                     @case(2)
                                         <td>
                                             <span class="badge rounded-pill bg-primary text-dark bg-opacity-25 fs-6 fw-normal">
-                                                追蹤中 (考慮中)
+                                                考慮中
                                             </span>
                                         </td>
                                     @break
