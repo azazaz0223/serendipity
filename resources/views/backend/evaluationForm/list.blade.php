@@ -166,6 +166,8 @@
                                                 已預約諮詢
                                             </span>
                                         </td>
+                                    @break
+
                                     @case(4)
                                         <td>
                                             <span class="badge rounded-pill bg-danger text-dark bg-opacity-25 fs-6 fw-normal">
