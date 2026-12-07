@@ -14,6 +14,12 @@
             box-sizing: border-box;
         }
 
+        #price .plan-header .title {
+            white-space: nowrap;
+            font-size: clamp(14px, 1.2vw, 20px);
+            text-align: center;
+        }
+
         #Top_bar .top_bar_right .action_button:hover {
             background: #b50609;
         }
@@ -151,10 +157,10 @@
         }
 
         /*.iconbox .mcb-item-icon_box_2-inner{
-                                align-content:center!important;
-                                display:flex;
-                                align-items:center;
-                            }*/
+                                    align-content:center!important;
+                                    display:flex;
+                                    align-items:center;
+                                }*/
 
         @media only screen and (max-width: 767px) {
             .track img {
