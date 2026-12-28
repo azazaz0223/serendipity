@@ -5,20 +5,20 @@
         }
 
         /* 統一 Plan 每一個欄位的最小高度 */
-        /* #price .pricing-box .plan-inside ul li {
-                min-height: 120px;
-                display: flex;
-                align-items: center;
-                justify-content: center;
-                text-align: center;
-                box-sizing: border-box;
-            }
+        #price .pricing-box .plan-inside ul li {
+            min-height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            box-sizing: border-box;
+        }
 
-            #price .plan-header .title {
-                white-space: nowrap;
-                font-size: clamp(14px, 1.2vw, 20px);
-                text-align: center;
-            } */
+        #price .plan-header .title {
+            white-space: nowrap;
+            font-size: clamp(14px, 1.2vw, 20px);
+            text-align: center;
+        }
 
         #Top_bar .top_bar_right .action_button:hover {
             background: #b50609;
